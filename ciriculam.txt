@@ -1,0 +1,68 @@
+8 days of building.
+One complete education.
+Each day builds on the previous. By the end, you'll have built a complete real-time voice agent.
+
+1
+Voice Agents & System Architecture
+What is a voice agent vs chatbot vs conversational AI
+Core architecture: Audio → ASR → LLM → TTS → Audio
+Batch vs streaming pipeline design
+Key challenges: latency, interruptions, turn-taking
+Overview of the voice agent ecosystem and frameworks
+Build a simple end-to-end voice interaction loop
+2
+Speech-to-Text (ASR) Foundations
+How automatic speech recognition works
+Audio preprocessing, feature extraction, decoding
+Whisper, faster-whisper, Distil-Whisper deep dive
+Implement local transcription pipeline in Python
+Microphone recording and live transcription
+Voice Activity Detection (VAD) for speech pipelines
+3
+Text-to-Speech & Voice Output
+How modern TTS systems work
+Trade-offs: latency, quality, controllability, cost
+Piper, Coqui TTS, ElevenLabs comparison
+Build a TTS pipeline in Python
+Real-time speech playback
+Local vs API-based TTS systems
+4
+LLMs as the Brain of a Voice Agent
+Why ASR + TTS alone is not enough
+LLMs as the reasoning and decision-making layer
+Prompting for voice: concise, spoken-style responses
+Transcript → LLM → spoken response loop
+Conversation history and context management
+Designing voice agent personalities
+5
+Tool Use, Memory & Agentic Workflows
+What makes a voice system an actual agent
+Tool calling: calculator, web search, scheduling, APIs
+Short-term vs long-term memory
+Context engineering: keep, compress, control latency
+Build a tool-using voice agent pipeline
+Example: voice assistant that searches and takes actions
+6
+Real-Time Streaming Voice Agents
+Turn-based vs real-time voice systems
+WebSockets, incremental ASR, partial transcripts
+Streaming TTS, endpointing, turn detection
+Barge-in and user interruption handling
+Build a real-time streaming voice loop
+Understanding production latency sources
+7
+Production-Grade Architecture
+Designing a robust, modular voice agent system
+Frontend, backend, ASR/LLM/TTS services, memory layer
+Fallbacks, retries, and failure handling
+Cost optimization and model selection
+Safety, filtering, and guardrails
+Frameworks comparison: Python+WS vs Pipecat/LiveKit
+8
+Final Project: End-to-End Voice Agent
+Build a complete voice agent from scratch
+Full pipeline: mic → VAD → ASR → LLM → tools → TTS
+Choose: receptionist, meeting, research, or desktop assistant
+Testing, debugging, and improving your system
+Deployment: local, browser-based, and cloud setups
+Extending into real-world products
